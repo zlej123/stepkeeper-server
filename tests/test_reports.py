@@ -22,7 +22,7 @@ def make_payload(**overrides):
         "note": "후보 3장이 전부 인트로 화면",
         "profile": "recipe",
         "language": "ko",
-        "analysis": {"title": "t", "_model": "gemini-flash-lite-latest"},
+        "analysis": {"title": "t", "_model": "gemini-3.5-flash-lite"},
         "picks": {"vg-1": "none"},
         "client": "apple/0.1.0",
     }
