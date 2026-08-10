@@ -53,7 +53,7 @@ class AnalyzeRequest(BaseModel):
     profile: str = "generic"
     language: str = "ko"
     max_guides: int = Field(default=5, ge=0, le=20)
-    model: str = "gemini-flash-lite-latest"
+    model: str = "gemini-3.5-flash-lite"
     duration: int | None = Field(
         default=None, ge=1,
         description="영상 길이(초). 플레이어를 가진 클라이언트가 넘기면 서버는 유튜브에 접속하지 않는다.")
